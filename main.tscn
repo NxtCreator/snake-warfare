@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://lja46rkc5346"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dm0k"]
+albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_qktli"]
+material = SubResource("StandardMaterial3D_7dm0k")
+
+[node name="Node3D" type="Node3D" unique_id=730902253]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=841255729]
+mesh = SubResource("PlaneMesh_qktli")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1818760595]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 4, 4)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=725157887]
+transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0, 0)
