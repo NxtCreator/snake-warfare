@@ -5,4 +5,3 @@ extends CharacterBody3D
 func _physics_process(_delta: float) -> void:
 	velocity = -global_transform.basis.z * speed
 	move_and_slide()
-	print(global_transform.basis.z)
