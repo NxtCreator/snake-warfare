@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://lja46rkc5346"]
 
+[ext_resource type="Script" uid="uid://ck1wrouo8c6cx" path="res://scripts/main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bs8gnvlbskkj6" path="res://snake_head.tscn" id="1_ig7tw"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dm0k"]
 albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
 
@@ -7,6 +10,7 @@ albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
 material = SubResource("StandardMaterial3D_7dm0k")
 
 [node name="Node3D" type="Node3D" unique_id=730902253]
+script = ExtResource("1_0xm2m")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=841255729]
 mesh = SubResource("PlaneMesh_qktli")
@@ -16,3 +20,6 @@ transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=725157887]
 transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0, 0)
+
+[node name="CharacterBody3D" parent="." unique_id=501352461 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.481, 0.25, -0.6841264)
