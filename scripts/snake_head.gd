@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
-@export var speed := 10.0
-@export var turn_speed := 2.0
+@export var speed := 5.0
+@export var turn_speed := 2.5
 var trail := []
 
 func _physics_process(delta: float) -> void:
