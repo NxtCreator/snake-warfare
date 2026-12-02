@@ -1,8 +1,12 @@
 extends Node3D
 
-@export var head: CharacterBody3D
-@export var N: int
+@export var leader: Node3D
+@export var spacing := 0.6
 
 func _physics_process(_delta: float) -> void:
-	if head.trail.size() > N:
-		global_position = head.trail[-N]
+	var to_leader := leader.global_position - global_position
+	var distance := to_leader.length()
+	if distance > spacing:
+		global_position += to_leader.normalized() * (distance - spacing)
+	if distance > 0.001:
+		look_at(leader.global_position, Vector3.UP)

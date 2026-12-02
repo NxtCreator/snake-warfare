@@ -30,9 +30,12 @@ transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64
 
 [node name="Head" parent="." unique_id=501352461 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
-speed = 2.0
+speed = 15.0
 
-[node name="BodySegement" parent="." unique_id=369275678 node_paths=PackedStringArray("head") instance=ExtResource("4_lquwl")]
+[node name="BodySegement" parent="." unique_id=369275678 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.5328292)
-head = NodePath("../Head")
-N = 20
+leader = NodePath("../Head")
+
+[node name="BodySegement2" parent="." unique_id=239565768 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -1.0719209)
+leader = NodePath("../BodySegement")
