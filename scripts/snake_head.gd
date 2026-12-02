@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-@export var speed := 1.0
+@export var speed := 10.0
 @export var turn_speed := 2.0
 var trail := []
 
@@ -13,5 +13,4 @@ func _physics_process(delta: float) -> void:
 	trail.append(global_position)
 	if trail.size()  > 100:
 		trail.pop_front()
-	print(trail.size())
 	move_and_slide()

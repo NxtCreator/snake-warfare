@@ -11,7 +11,7 @@ material = SubResource("StandardMaterial3D_qktli")
 [sub_resource type="BoxShape3D" id="BoxShape3D_62jd7"]
 size = Vector3(0.5, 0.5, 0.5)
 
-[node name="CharacterBody3D" type="CharacterBody3D" unique_id=501352461]
+[node name="Head" type="CharacterBody3D" unique_id=501352461]
 script = ExtResource("1_1ssvg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=912109314]
