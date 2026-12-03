@@ -10,7 +10,6 @@ var segments: Array[Node3D] = []
 
 func die():
 	alive = false
-	print("Dead")
 
 func grow():
 	var leader_node = self if segments.is_empty() else segments[-1]
@@ -20,7 +19,6 @@ func grow():
 	segment.global_position = leader_node.global_position
 	segments.append(segment)
 	pellets_eaten += 1
-	print(pellets_eaten)
 
 func _physics_process(delta: float) -> void:
 	if !alive:
