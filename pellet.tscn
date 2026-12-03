@@ -13,7 +13,7 @@ size = Vector3(0.3, 0.3, 0.3)
 [sub_resource type="BoxShape3D" id="BoxShape3D_qktli"]
 size = Vector3(0.3, 0.3, 0.3)
 
-[node name="Pellet" type="Area3D" unique_id=1787857802]
+[node name="Pellet" type="Area3D" unique_id=1787857802 groups=["pellets"]]
 script = ExtResource("1_6rd4r")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1081472287]

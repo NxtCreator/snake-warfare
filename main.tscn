@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://beh2m1ilrj81w" path="res://scripts/camera_3d.gd" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cb73pi0tddv8y" path="res://body_segment.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dslmumctrmpus" path="res://pellet.tscn" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://dw34epylx6i7k" path="res://scripts/pellet_spawner.gd" id="6_7mycd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dm0k"]
 albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
@@ -13,7 +14,7 @@ albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
 material = SubResource("StandardMaterial3D_7dm0k")
 size = Vector2(60, 60)
 
-[node name="Node3D" type="Node3D" unique_id=730902253]
+[node name="Main" type="Node3D" unique_id=730902253]
 script = ExtResource("1_0xm2m")
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=841255729]
@@ -34,3 +35,12 @@ segment_scene = ExtResource("4_lquwl")
 
 [node name="Pellet" parent="." unique_id=1787857802 instance=ExtResource("5_lquwl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.15, 1)
+
+[node name="PelletSpawner" type="Node3D" parent="." unique_id=999582335]
+script = ExtResource("6_7mycd")
+pellet_scene = ExtResource("5_lquwl")
+
+[node name="Timer" type="Timer" parent="PelletSpawner" unique_id=7447950]
+autostart = true
+
+[connection signal="timeout" from="PelletSpawner/Timer" to="PelletSpawner" method="_on_timer_timeout"]
