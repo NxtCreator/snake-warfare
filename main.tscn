@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bs8gnvlbskkj6" path="res://snake_head.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://beh2m1ilrj81w" path="res://scripts/camera_3d.gd" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cb73pi0tddv8y" path="res://body_segment.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://dslmumctrmpus" path="res://pellet.tscn" id="5_lquwl"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dm0k"]
 albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
@@ -41,3 +42,6 @@ leader = NodePath("../BodySegement")
 [node name="BodySegement3" parent="." unique_id=2073308650 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -1.6280847)
 leader = NodePath("../BodySegement2")
+
+[node name="Pellet" parent="." unique_id=1787857802 instance=ExtResource("5_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.15, 1)

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c5ippu6aabgpu" path="res://scripts/pellet.gd" id="1_6rd4r"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0rbt"]
-albedo_color = Color(0.45840502, 0.45840508, 0.45840502, 1)
+albedo_color = Color(0.78431374, 0.9411765, 0.19215687, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_62jd7"]
 material = SubResource("StandardMaterial3D_s0rbt")
