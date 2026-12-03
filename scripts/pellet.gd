@@ -2,6 +2,6 @@ extends Area3D
 
 
 
-func _on_body_entered(body: Node3D) -> void:
+func _on_body_entered(_body: Node3D) -> void:
 	print("touched pellet!")
 	queue_free()
