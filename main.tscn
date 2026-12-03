@@ -16,7 +16,6 @@ size = Vector2(60, 60)
 script = ExtResource("1_0xm2m")
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=841255729]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020327568, 0.01954031, -0.018521309)
 mesh = SubResource("PlaneMesh_qktli")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1818760595 node_paths=PackedStringArray("target")]
@@ -29,13 +28,16 @@ offset = Vector3(0.481, 3.75, 7.317)
 transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0, 0)
 
 [node name="Head" parent="." unique_id=501352461 instance=ExtResource("1_ig7tw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
-speed = 15.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 
 [node name="BodySegement" parent="." unique_id=369275678 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.5328292)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.5328292)
 leader = NodePath("../Head")
 
 [node name="BodySegement2" parent="." unique_id=239565768 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -1.0719209)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -1.0719209)
 leader = NodePath("../BodySegement")
+
+[node name="BodySegement3" parent="." unique_id=2073308650 node_paths=PackedStringArray("leader") instance=ExtResource("4_lquwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -1.6280847)
+leader = NodePath("../BodySegement2")

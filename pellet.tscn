@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dslmumctrmpus"]
+
+[ext_resource type="Script" uid="uid://c5ippu6aabgpu" path="res://scripts/pellet.gd" id="1_6rd4r"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0rbt"]
+albedo_color = Color(0.45840502, 0.45840508, 0.45840502, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_62jd7"]
+material = SubResource("StandardMaterial3D_s0rbt")
+size = Vector3(0.3, 0.3, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qktli"]
+size = Vector3(0.3, 0.3, 0.3)
+
+[node name="Pellet" type="Area3D" unique_id=1787857802]
+script = ExtResource("1_6rd4r")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1081472287]
+mesh = SubResource("BoxMesh_62jd7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=321680087]
+shape = SubResource("BoxShape3D_qktli")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
