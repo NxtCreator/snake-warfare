@@ -3,6 +3,11 @@ extends CharacterBody3D
 @export var speed := 5.0
 @export var turn_speed := 2.5
 var trail := []
+var pellets_eaten = 0
+
+func grow():
+	pellets_eaten += 1
+	print(pellets_eaten)
 
 func _physics_process(delta: float) -> void:
 	velocity = -global_transform.basis.z * speed
