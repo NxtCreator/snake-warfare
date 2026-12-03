@@ -4,8 +4,13 @@ extends CharacterBody3D
 @export var turn_speed := 2.5
 @export var segment_scene: PackedScene
 
+var alive := true
 var pellets_eaten = 0
 var segments: Array[Node3D] = []
+
+func die():
+	alive = false
+	print("Dead")
 
 func grow():
 	var leader_node = self if segments.is_empty() else segments[-1]
@@ -18,6 +23,8 @@ func grow():
 	print(pellets_eaten)
 
 func _physics_process(delta: float) -> void:
+	if !alive:
+		return
 	velocity = -global_transform.basis.z * speed
 	if Input.is_action_pressed("turn_left"):
 		rotate_y(turn_speed * delta)
