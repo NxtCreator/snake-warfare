@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://doudihl4gdi2w"]
+
+[ext_resource type="Script" uid="uid://bas76m6macnuv" path="res://scripts/kill_zone.gd" id="1_tuh0n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62jd7"]
+size = Vector3(1, 2, 62)
+
+[node name="kill_zone" type="Area3D" unique_id=464095025]
+script = ExtResource("1_tuh0n")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=403459119]
+shape = SubResource("BoxShape3D_62jd7")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
