@@ -5,10 +5,20 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_62jd7"]
 size = Vector3(1, 2, 62)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qktli"]
+albedo_color = Color(0.8901961, 0.3137255, 0.42352942, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_62jd7"]
+material = SubResource("StandardMaterial3D_qktli")
+size = Vector3(1, 2, 62)
+
 [node name="kill_zone" type="Area3D" unique_id=464095025]
 script = ExtResource("1_tuh0n")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=403459119]
 shape = SubResource("BoxShape3D_62jd7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1247314645]
+mesh = SubResource("BoxMesh_62jd7")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
