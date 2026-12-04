@@ -9,6 +9,7 @@ var pellets_eaten = 0
 var segments: Array[Node3D] = []
 
 signal died
+signal score_changed(new_score: int)
 
 func die():
 	alive = false
@@ -24,6 +25,7 @@ func grow():
 	segment.global_position = leader_node.global_position
 	segments.append(segment)
 	pellets_eaten += 1
+	score_changed.emit(pellets_eaten)
 
 func _physics_process(delta: float) -> void:
 	if !alive:
