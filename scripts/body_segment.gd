@@ -2,6 +2,7 @@ extends Node3D
 
 @export var leader: Node3D
 @export var spacing := 0.6
+var index := 0
 
 func _physics_process(_delta: float) -> void:
 	var to_leader := leader.global_position - global_position
