@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ck1wrouo8c6cx" path="res://scripts/main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://bs8gnvlbskkj6" path="res://snake_head.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://beh2m1ilrj81w" path="res://scripts/camera_3d.gd" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dc40tc0i8pru3" path="res://pillar.tscn" id="2_kek77"]
 [ext_resource type="PackedScene" uid="uid://cb73pi0tddv8y" path="res://body_segment.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dslmumctrmpus" path="res://pellet.tscn" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://dw34epylx6i7k" path="res://scripts/pellet_spawner.gd" id="6_7mycd"]
@@ -18,6 +19,12 @@ size = Vector2(60, 60)
 
 [node name="Main" type="Node3D" unique_id=730902253]
 script = ExtResource("1_0xm2m")
+
+[node name="Pillar" parent="." unique_id=800178060 instance=ExtResource("2_kek77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1, 10)
+
+[node name="Pillar2" parent="." unique_id=2108497383 instance=ExtResource("2_kek77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1, -21)
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=841255729]
 mesh = SubResource("PlaneMesh_qktli")
