@@ -22,3 +22,5 @@ mesh = SubResource("BoxMesh_62jd7")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=832475528]
 shape = SubResource("BoxShape3D_62jd7")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
