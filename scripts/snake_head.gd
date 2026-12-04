@@ -8,8 +8,11 @@ var alive := true
 var pellets_eaten = 0
 var segments: Array[Node3D] = []
 
+signal died
+
 func die():
 	alive = false
+	died.emit()
 
 func grow():
 	var leader_node = self if segments.is_empty() else segments[-1]
