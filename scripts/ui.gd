@@ -1,7 +1,6 @@
 extends CanvasLayer
 
 @export var head: CharacterBody3D
-@export var label: Label
 
 var game_over := false
 
