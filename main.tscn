@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dslmumctrmpus" path="res://pellet.tscn" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://dw34epylx6i7k" path="res://scripts/pellet_spawner.gd" id="6_7mycd"]
 [ext_resource type="PackedScene" uid="uid://doudihl4gdi2w" path="res://kill_zone.tscn" id="7_272bh"]
-[ext_resource type="Script" uid="uid://basdub001c77m" path="res://scripts/canvas_layer.gd" id="8_5vw27"]
+[ext_resource type="Script" uid="uid://basdub001c77m" path="res://scripts/ui.gd" id="8_5vw27"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7dm0k"]
 albedo_color = Color(0.19215687, 0.6509804, 0.4627451, 1)
