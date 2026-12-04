@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dc40tc0i8pru3"]
 
+[ext_resource type="Script" uid="uid://bas76m6macnuv" path="res://scripts/kill_zone.gd" id="1_rjv88"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qktli"]
 shading_mode = 0
 albedo_color = Color(0.62433165, 0.6805214, 0.6783775, 1)
@@ -11,10 +13,13 @@ size = Vector3(1, 2, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_s0rbt"]
 size = Vector3(1, 2, 1)
 
-[node name="Area3D" type="Area3D" unique_id=800178060]
+[node name="Pillar" type="Area3D" unique_id=800178060]
+script = ExtResource("1_rjv88")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=34542273]
 mesh = SubResource("BoxMesh_62jd7")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=41474887]
 shape = SubResource("BoxShape3D_s0rbt")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
