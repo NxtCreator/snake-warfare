@@ -13,7 +13,7 @@ size = Vector3(1, 2, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_s0rbt"]
 size = Vector3(1, 2, 1)
 
-[node name="Pillar" type="Area3D" unique_id=800178060]
+[node name="Pillar" type="Area3D" unique_id=800178060 groups=["obstacles"]]
 script = ExtResource("1_rjv88")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=34542273]

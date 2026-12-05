@@ -12,7 +12,7 @@ size = Vector3(0.5, 0.5, 0.5)
 [sub_resource type="BoxShape3D" id="BoxShape3D_62jd7"]
 size = Vector3(0.5, 0.5, 0.5)
 
-[node name="BodySegement" type="Node3D" unique_id=369275678]
+[node name="BodySegement" type="Node3D" unique_id=369275678 groups=["snake"]]
 script = ExtResource("1_chns8")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1244325822]
