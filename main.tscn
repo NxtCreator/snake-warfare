@@ -94,6 +94,7 @@ anchor_right = 1.0
 offset_left = -40.0
 offset_bottom = 23.0
 grow_horizontal = 0
+theme_override_font_sizes/font_size = 48
 text = "0"
 
 [connection signal="timeout" from="PelletSpawner/Timer" to="PelletSpawner" method="_on_timer_timeout"]
