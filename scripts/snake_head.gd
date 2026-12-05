@@ -11,9 +11,23 @@ var segments: Array[Node3D] = []
 signal died
 signal score_changed(new_score: int)
 
+func _ready() -> void:
+	for i in 2:
+		_spawn_segment.call_deferred()
+
 func die():
 	alive = false
 	died.emit()
+
+
+func _spawn_segment() -> void:
+	var leader_node = self if segments.is_empty() else segments[-1]
+	var segment = segment_scene.instantiate()
+	segment.leader = leader_node
+	segment.index = segments.size()
+	get_parent().add_child(segment)
+	segment.global_position = leader_node.global_position
+	segments.append(segment)
 
 func grow():
 	var leader_node = self if segments.is_empty() else segments[-1]
