@@ -33,7 +33,7 @@ mesh = SubResource("PlaneMesh_qktli")
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 4, 4)
 script = ExtResource("2_h2yge")
 target = NodePath("../Head")
-offset = Vector3(0.481, 1.838, 5.122)
+offset = Vector3(0.481, 3.75, 7.317)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=725157887]
 transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0, 0)
