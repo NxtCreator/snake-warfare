@@ -7,16 +7,30 @@ albedo_color = Color(0.13136768, 0.42068896, 0.72027797, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_62jd7"]
 material = SubResource("StandardMaterial3D_qktli")
+size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_62jd7"]
 size = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0rbt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_qktli"]
+material = SubResource("StandardMaterial3D_s0rbt")
+size = Vector3(0.12, 0.12, 0.12)
 
 [node name="Head" type="CharacterBody3D" unique_id=501352461 groups=["snake"]]
 script = ExtResource("1_1ssvg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=912109314]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 mesh = SubResource("BoxMesh_62jd7")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=666690876]
 shape = SubResource("BoxShape3D_62jd7")
+
+[node name="eye" type="MeshInstance3D" parent="." unique_id=523330742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.1, -0.15)
+mesh = SubResource("BoxMesh_qktli")
+
+[node name="eye2" type="MeshInstance3D" parent="." unique_id=726491253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.1, -0.15)
+mesh = SubResource("BoxMesh_qktli")
